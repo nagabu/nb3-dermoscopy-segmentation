@@ -1,0 +1,238 @@
+{
+ "ISIC_0010356": {
+  "isic": "ISIC_0010356",
+  "sec_r1": 72.6,
+  "usage_r1": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 4474,
+   "totalTokenCount": 14475,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 8767,
+   "serviceTier": "standard"
+  },
+  "sec_r2": 42.2,
+  "usage_r2": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 3529,
+   "totalTokenCount": 9750,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 4987,
+   "serviceTier": "standard"
+  },
+  "dice_r1": 0.7821,
+  "precision_r1": 1.0,
+  "recall_r1": 0.6422,
+  "dice_r2": 0.7679,
+  "precision_r2": 1.0,
+  "recall_r2": 0.6232,
+  "agree_dice": 0.9775,
+  "agree_iou": 0.956
+ },
+ "ISIC_0000120": {
+  "isic": "ISIC_0000120",
+  "sec_r1": 94.4,
+  "usage_r1": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 4133,
+   "totalTokenCount": 16470,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 11103,
+   "serviceTier": "standard"
+  },
+  "sec_r2": 131.2,
+  "usage_r2": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 5528,
+   "totalTokenCount": 22000,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 15238,
+   "serviceTier": "standard"
+  },
+  "dice_r1": 0.9791,
+  "precision_r1": 0.9822,
+  "recall_r1": 0.976,
+  "dice_r2": 0.7388,
+  "precision_r2": 0.9999,
+  "recall_r2": 0.5858,
+  "agree_dice": 0.7418,
+  "agree_iou": 0.5896
+ },
+ "ISIC_0010488": {
+  "isic": "ISIC_0010488",
+  "sec_r1": 40.9,
+  "usage_r1": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 1753,
+   "totalTokenCount": 7003,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 4016,
+   "serviceTier": "standard"
+  },
+  "sec_r2": 67.9,
+  "usage_r2": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 3369,
+   "totalTokenCount": 12171,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 7568,
+   "serviceTier": "standard"
+  },
+  "dice_r1": 0.837,
+  "precision_r1": 1.0,
+  "recall_r1": 0.7197,
+  "dice_r2": 0.8158,
+  "precision_r2": 1.0,
+  "recall_r2": 0.6888,
+  "agree_dice": 0.9775,
+  "agree_iou": 0.9561
+ },
+ "ISIC_0000143": {
+  "isic": "ISIC_0000143",
+  "sec_r1": 58.6,
+  "usage_r1": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 3720,
+   "totalTokenCount": 9508,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 4554,
+   "serviceTier": "standard"
+  },
+  "sec_r2": 72.7,
+  "usage_r2": {
+   "promptTokenCount": 1234,
+   "candidatesTokenCount": 3774,
+   "totalTokenCount": 11160,
+   "promptTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1680
+    }
+   ],
+   "thoughtsTokenCount": 6152,
+   "serviceTier": "standard"
+  },
+  "dice_r1": 0.8318,
+  "precision_r1": 1.0,
+  "recall_r1": 0.7121,
+  "dice_r2": 0.8127,
+  "precision_r2": 0.9998,
+  "recall_r2": 0.6846,
+  "agree_dice": 0.9775,
+  "agree_iou": 0.956
+ }
+}

@@ -1,0 +1,9 @@
+Create a segmentation mask of the skin lesion in this dermoscopy image. The lesion area must be pure white (RGB 255,255,255) and everything else pure black (RGB 0,0,0). Keep exactly the same image size, framing, position and scale as the input image. No text, no borders, no other elements.
+
+---
+Provenance (recorded 2026-12-11): recovered verbatim from the Antigravity (agy)
+execution transcripts on this VM, sessions of 2026-12-10 22:50-22:52 JST
+(~/.gemini/antigravity-cli/brain/e76bb41c-.../ and 6737f0a2-.../ transcript_full.jsonl),
+which drove the AGY route (16 of the 30 UI images). The tasking text in those
+transcripts instructs the prompt to be used "verbatim without modifying it".
+The AI Studio route (14 images) used the same fixed prompt per the study design.

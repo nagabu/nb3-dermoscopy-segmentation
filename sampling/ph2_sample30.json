@@ -1,0 +1,85 @@
+{
+ "seed": "20261211",
+ "method": "stratified; within category sort by SHA-256('20261211:<IMD>') hex ascending, take first N",
+ "targets": {
+  "melanoma": 6,
+  "atypical_nevus": 12,
+  "common_nevus": 12
+ },
+ "population": {
+  "common_nevus": 80,
+  "atypical_nevus": 80,
+  "melanoma": 40
+ },
+ "by_category": {
+  "melanoma": [
+   "IMD406",
+   "IMD425",
+   "IMD080",
+   "IMD410",
+   "IMD435",
+   "IMD240"
+  ],
+  "atypical_nevus": [
+   "IMD014",
+   "IMD171",
+   "IMD328",
+   "IMD049",
+   "IMD126",
+   "IMD393",
+   "IMD006",
+   "IMD154",
+   "IMD256",
+   "IMD140",
+   "IMD036",
+   "IMD040"
+  ],
+  "common_nevus": [
+   "IMD050",
+   "IMD042",
+   "IMD197",
+   "IMD133",
+   "IMD394",
+   "IMD389",
+   "IMD400",
+   "IMD025",
+   "IMD146",
+   "IMD381",
+   "IMD003",
+   "IMD112"
+  ]
+ },
+ "sample30": [
+  "IMD003",
+  "IMD006",
+  "IMD014",
+  "IMD025",
+  "IMD036",
+  "IMD040",
+  "IMD042",
+  "IMD049",
+  "IMD050",
+  "IMD080",
+  "IMD112",
+  "IMD126",
+  "IMD133",
+  "IMD140",
+  "IMD146",
+  "IMD154",
+  "IMD171",
+  "IMD197",
+  "IMD240",
+  "IMD256",
+  "IMD328",
+  "IMD381",
+  "IMD389",
+  "IMD393",
+  "IMD394",
+  "IMD400",
+  "IMD406",
+  "IMD410",
+  "IMD425",
+  "IMD435"
+ ],
+ "missing_files": []
+}

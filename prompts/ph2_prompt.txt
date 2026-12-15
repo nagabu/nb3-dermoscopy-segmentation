@@ -1,0 +1,1 @@
+Create a segmentation mask of the skin lesion in this dermoscopy image. The lesion area must be pure white (RGB 255,255,255) and everything else pure black (RGB 0,0,0). Keep exactly the same image size, framing, position and scale as the input image. No text, no borders, no other elements.
