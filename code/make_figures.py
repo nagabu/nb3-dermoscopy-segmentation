@@ -157,7 +157,7 @@ for ax, conds, title in [(axes[0], isic_conds, "ISIC (n = 30) — exploratory;\n
 axes[0].set_ylabel("Mean Dice (bootstrap 95% CI)")
 axes[0].set_ylim(0.60, 1.00)
 fig.suptitle("Generator–MedSAM combination conditions", fontsize=11)
-save(fig, "fig3_combination")
+save(fig, "fig5_combination")
 
 # ---------- Fig 4: T-DOT-01 repeats (Table 2b values) ----------
 tdot = [("ISIC_0010356", 0.656, [0.824, 0.742, 0.718, 0.804, 0.743]),
@@ -202,7 +202,7 @@ ax.set_xlabel("Larger derived-box side as fraction of corresponding image side\n
 ax.set_ylabel("nbbox10 Dice − NB3 run 1 Dice")
 ax.set_title("PH2 post hoc box audit (observation only; causation untested)", fontsize=11)
 ax.legend(fontsize=9, loc="lower left"); ax.grid(alpha=0.25)
-save(fig, "fig5_ph2_box_audit")
+save(fig, "fig6_ph2_box_audit")
 # ---------- Fig 6: API inter-run agreement, all 30 primary ISIC ----------
 import csv as _csv
 api_rows = list(_csv.DictReader(open(f"{BASE}/api_remaining/summary30.csv")))
@@ -239,6 +239,6 @@ ax.set_ylabel("Inter-run agreement Dice (API run 1 vs run 2)")
 ax.set_ylim(0.50, 1.02); ax.set_xlim(-1, 30)
 ax.set_title("API reproducibility across all 30 primary ISIC images", fontsize=11)
 ax.legend(fontsize=8.5, loc="lower right"); ax.grid(axis="y", alpha=0.25)
-save(fig, "fig6_api_agreement")
+save(fig, "fig3_api_agreement")
 
 print("done")

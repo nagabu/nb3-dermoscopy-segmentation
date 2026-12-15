@@ -1,6 +1,6 @@
 # Tables (extracted verbatim from medrxiv_draft_v5.md, 2026-12-15)
 
-Note: the ISIC combination conditions are reported in the text (Section 3.7.1) and Figure 3; there is no separate ISIC combination table in draft v5. Table 5 covers the PH2 combination conditions.
+Note: the ISIC combination conditions are reported in the text (Section 3.7.1) and Figure 5; there is no separate ISIC combination table in draft v5. Table 5 covers the PH2 combination conditions.
 
 | Evaluation | n | Dice, mean (median; range) | Precision, mean | Recall, mean | Area ratio, mean |
 |---|---:|---:|---:|---:|---:|
