@@ -84,4 +84,4 @@ remain under their original terms.
 ## Citation
 
 Please cite the medRxiv preprint (DOI to be added) and this repository
-(Zenodo DOI to be added after archiving).
+(https://doi.org/10.5281/zenodo.25219942).
