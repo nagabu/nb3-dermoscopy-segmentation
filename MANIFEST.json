@@ -2,7 +2,7 @@
  "package": "nb3-dermoscopy-segmentation",
  "built": "2026-12-15",
  "file_count": 448,
- "total_bytes": 102834089,
+ "total_bytes": 102833329,
  "files": [
   {
    "path": "LICENSE",
@@ -55,8 +55,8 @@
   {
    "path": "code/make_figures.py",
    "source": "Evaluation/generation code (figures/make_figures.py)",
-   "bytes": 13590,
-   "sha256": "76c4f013a24f7c015b4e05b181cd82673048ba4122738b5f964e27fd8e5cd63a"
+   "bytes": 13659,
+   "sha256": "cd48de2be6f9cd26510395d61f2fc40388412228f54120d554869c0795fbf083"
   },
   {
    "path": "code/medsam_combo_colab.py",
@@ -115,8 +115,8 @@
   {
    "path": "figures/captions.md",
    "source": "Figure captions / manuscript tables",
-   "bytes": 4219,
-   "sha256": "3cd7a65e2ec6a482ef64fd429ed46f9d7c067b93e7916457b764a0f798c3f130"
+   "bytes": 4300,
+   "sha256": "40da61b90457cdaea3377f1f40f2e181bacbf8fb18c1ace63bdfc131ea23b4df"
   },
   {
    "path": "figures/fig1_dice_distribution.pdf",
@@ -133,14 +133,14 @@
   {
    "path": "figures/fig2_precision_recall.pdf",
    "source": "Manuscript figures PDF",
-   "bytes": 19539,
-   "sha256": "5aa46dbda80e634b827fda63701609cc1d1c737fef3b00bca679bba4184aff75"
+   "bytes": 19567,
+   "sha256": "7644af656276c15acab9fa1850a03b2bf5e82fd20eae2b5932721af7562bd600"
   },
   {
    "path": "figures/fig2_precision_recall.png",
    "source": "Manuscript figures PNG",
-   "bytes": 164066,
-   "sha256": "98fe349f036ad36e818468ef4555c301d2d708243dd41d3c43444c1cc9cd4e58"
+   "bytes": 163128,
+   "sha256": "36ebcd917ac4890dfa2981b68233562cccdb611eddab08eb949820b6ba5385ec"
   },
   {
    "path": "figures/fig3_api_agreement.pdf",

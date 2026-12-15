@@ -17,7 +17,8 @@ precision = recall diagonal, i.e. errors were biased toward omission of
 reference lesion area (under-segmentation bias relative to the reference
 masks) in both samples. Precision, recall, and related summaries are derived
 from the same masks and are not independent lines of evidence. Rings mark
-group means. Route definitions as in Figure 1.
+group means. All 60 cases are plotted, including the PH2 case with the
+lowest recall (0.272). Route definitions as in Figure 1.
 
 **Figure 3.** Inter-run agreement Dice between the two API dense-segmentation
 masks for each of the 30 primary ISIC images, sorted by agreement. The API arm

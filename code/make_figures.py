@@ -94,8 +94,8 @@ save(fig, "fig1_dice_distribution")
 
 # ---------- Fig 2: precision vs recall ----------
 fig, ax = plt.subplots(figsize=(6.4, 5.2))
-ax.plot([0.3, 1.02], [0.3, 1.02], color=C["grey"], lw=1, ls="--", zorder=1)
-ax.text(0.56, 0.585, "precision = recall", rotation=33, color=C["grey"], fontsize=9)
+ax.plot([0.2, 1.02], [0.2, 1.02], color=C["grey"], lw=1, ls="--", zorder=1)
+ax.text(0.56, 0.60, "precision = recall", rotation=38, color=C["grey"], fontsize=9)
 ax.scatter([r["recall"] for r in routeA], [r["precision"] for r in routeA],
            s=52, c=C["orange"], marker="o", edgecolors="white", linewidths=0.6,
            label="ISIC Route A (n = 16)", zorder=3)
@@ -112,7 +112,7 @@ for vals, col, mk in [([(r["recall"], r["precision"]) for r in routeA], C["orang
     ax.scatter(*m, s=260, facecolors="none", edgecolors=col, linewidths=2, zorder=4)
 ax.set_xlabel("Recall (coverage of reference lesion)")
 ax.set_ylabel("Precision")
-ax.set_xlim(0.3, 1.02); ax.set_ylim(0.55, 1.02)
+ax.set_xlim(0.2, 1.02); ax.set_ylim(0.55, 1.02)  # xlim widened 2026-12-15: PH2 min recall 0.272 (IMD425) was clipped
 ax.set_title("Precision vs recall per case (rings: group means)", fontsize=11)
 ax.legend(fontsize=8.5, loc="lower left", framealpha=0.95)
 ax.grid(alpha=0.25)
