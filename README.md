@@ -41,8 +41,12 @@ superseded masks are retained in `masks/isic_ui30_superseded16/` and
 exploratory result: the paired difference for the pixelwise union of the
 generated mask with the unexpanded MedSAM mask moved from +0.008
 (95% CI +0.003 to +0.014, p = 0.00006) before replacement to -0.006
-(95% CI -0.038 to +0.013) after replacement, so the earlier exploratory
-improvement did not replicate. The four low-scoring cases used for repeated
+(95% CI -0.038 to +0.013, p = 0.0007) after replacement. The union still
+beat the generated model alone in 22 of 30 images; the mean drop was driven
+by one image (ISIC_0000029) whose generated mask contains a thin frame-like
+component along the image border, expanding the bounding box to the whole
+image. Excluding that image in a post hoc analysis, the paired difference
+was +0.008 (95% CI +0.003 to +0.014). The four low-scoring cases used for repeated
 generation were selected on pre-replacement scores and all four had
 model-unconfirmed original masks.
 

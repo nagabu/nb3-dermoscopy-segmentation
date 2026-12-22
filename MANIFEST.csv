@@ -1,6 +1,6 @@
 path,source,bytes,sha256
 LICENSE,nb3 repo update 2026-12-22 (post-replacement),720,af134c421274f5bd100a35f7f12c2e7e36d08cb804ccfe8c06ef6511c929ec69
-README.md,nb3 repo update 2026-12-22 (post-replacement),6281,e2633eb54dc5f596639ed9c1de5adbe972170c833829d7a0d12b1f18ab2c8d14
+README.md,nb3 repo update 2026-12-22 (post-replacement),6589,4c8bc68439e5ac09e0d930910615a4843a37645210fe1a6531aaed8101c311b2
 code/api_remaining.py,nb3 repo update 2026-12-22 (post-replacement),5087,68c859ef64e8b12aa1e763e65e886c8170bc3328731bf05dc88d2c6b5cf73ee2
 code/api_remaining_analysis.py,nb3 repo update 2026-12-22 (post-replacement),4823,6f663e87e6a78a5ccbc81d265af555f428efece31b08f8a7f4243db444640f4b
 code/api_remaining_worker.py,nb3 repo update 2026-12-22 (post-replacement),3052,c3b7a30837a949d33d47b7c58bf5cdc98d023b8bca85a082e706a8b18354aa65
@@ -452,13 +452,11 @@ sampling/ph2_sample30.json,nb3 repo update 2026-12-22 (post-replacement),1172,83
 scores/api_summary30.csv,nb3 repo update 2026-12-22 (post-replacement),2952,1c72034fdec296d79991b30aa8618c0248d07eedda525921bf9b5f21dfd6afa7
 scores/api_summary30.json,nb3 repo update 2026-12-22 (post-replacement),7096,617d60aaa1b68ecb18507f033b8f3dd6d458a35a8a8b6de4964942f4c34b950c
 scores/combination_extra_numbers.json,nb3 repo update 2026-12-22 (post-replacement),28492,7f77d28aed8bcdb7d820576a74aaab6bd8a68d8360b73ccc2af1d1fbafb155bc
-scores/combination_numbers.json,nb3 repo update 2026-12-22 (post-replacement),16879,169ec10f73a728700d3fcff1a530c0b10490c285b6ce7844f70501cb9014cabd
 scores/hardcase_result.json,nb3 repo update 2026-12-22 (post-replacement),1213,a246e4ba09656e9df6c4fe87085f202c76a6120746426b632fdfb9e5c6f23482
 scores/isic_aistudio30.json,nb3 repo update 2026-12-22 (post-replacement),6874,1288331737fd6b21c32aefc266d85c784717b7cd3994808c2333cf3f43eaad89
 scores/isic_aistudio30_per_image.csv,nb3 repo update 2026-12-22 (post-replacement),3428,3785240cc3f0954aed6cff08798c134cc806f73308535910ad801f0b48121311
 scores/isic_regen16_metadata.csv,nb3 repo update 2026-12-22 (post-replacement),5653,5d36227f15be17b144ffd706038df97a037cab5feab2b9081e851702ebb78e31
 scores/isic_regen16_score_summary.json,nb3 repo update 2026-12-22 (post-replacement),12955,0cb339fecb06ebb786cf8c10dcc551d1763c46681c1dd2ad3ebf5cf2796d57ed
-scores/isic_ui30_dice.json,nb3 repo update 2026-12-22 (post-replacement),750,511446187d2673b050c32a3c4a930a50ec5e872c62bed3dcceadc0e2b2faf38a
 scores/isic_ui30_results.json,nb3 repo update 2026-12-22 (post-replacement),2768,54b731f44776088c063df88d391b1f41466bb062ada42b3dedc1af5acfd104b3
 scores/medsam_isic_regen_results.json,nb3 repo update 2026-12-22 (post-replacement),10985,23484a01595a78f227bed0b5eddb1bc920c63843d98d6740c459fe3e2c015667
 scores/medsam_results.json,nb3 repo update 2026-12-22 (post-replacement),2216,fda44d7f3de0e5127077e96b37ff9a49809d2381afb03b5f23a940eef998b8ea

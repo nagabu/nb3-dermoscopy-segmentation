@@ -8,8 +8,8 @@
  {
   "path": "README.md",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 6281,
-  "sha256": "e2633eb54dc5f596639ed9c1de5adbe972170c833829d7a0d12b1f18ab2c8d14"
+  "bytes": 6589,
+  "sha256": "4c8bc68439e5ac09e0d930910615a4843a37645210fe1a6531aaed8101c311b2"
  },
  {
   "path": "code/api_remaining.py",
@@ -2718,12 +2718,6 @@
   "sha256": "7f77d28aed8bcdb7d820576a74aaab6bd8a68d8360b73ccc2af1d1fbafb155bc"
  },
  {
-  "path": "scores/combination_numbers.json",
-  "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 16879,
-  "sha256": "169ec10f73a728700d3fcff1a530c0b10490c285b6ce7844f70501cb9014cabd"
- },
- {
   "path": "scores/hardcase_result.json",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
   "bytes": 1213,
@@ -2752,12 +2746,6 @@
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
   "bytes": 12955,
   "sha256": "0cb339fecb06ebb786cf8c10dcc551d1763c46681c1dd2ad3ebf5cf2796d57ed"
- },
- {
-  "path": "scores/isic_ui30_dice.json",
-  "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 750,
-  "sha256": "511446187d2673b050c32a3c4a930a50ec5e872c62bed3dcceadc0e2b2faf38a"
  },
  {
   "path": "scores/isic_ui30_results.json",
