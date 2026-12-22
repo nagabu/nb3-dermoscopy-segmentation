@@ -1,0 +1,138 @@
+{
+ "ISIC_0000112": {
+  "dice_gtbox": 0.7924,
+  "dice_nbbox": 0.7694,
+  "sec": 34.8
+ },
+ "ISIC_0000555": {
+  "dice_gtbox": 0.7849,
+  "dice_nbbox": 0.7262,
+  "sec": 33.7
+ },
+ "ISIC_0011333": {
+  "dice_gtbox": 0.8832,
+  "sec": 33.7
+ },
+ "ISIC_0010850": {
+  "dice_gtbox": 0.7067,
+  "sec": 31.0
+ },
+ "ISIC_0010374": {
+  "dice_gtbox": 0.9445,
+  "sec": 32.4
+ },
+ "ISIC_0006114": {
+  "dice_gtbox": 0.6489,
+  "dice_nbbox": 0.6095,
+  "sec": 31.6
+ },
+ "ISIC_0000514": {
+  "dice_gtbox": 0.8306,
+  "dice_nbbox": 0.8785,
+  "sec": 33.5
+ },
+ "ISIC_0014919": {
+  "dice_gtbox": 0.9256,
+  "sec": 35.0
+ },
+ "ISIC_0000426": {
+  "dice_gtbox": 0.8913,
+  "dice_nbbox": 0.7889,
+  "sec": 32.4
+ },
+ "ISIC_0015312": {
+  "dice_gtbox": 0.8848,
+  "sec": 31.0
+ },
+ "ISIC_0013606": {
+  "dice_gtbox": 0.3788,
+  "sec": 29.1
+ },
+ "ISIC_0000143": {
+  "dice_gtbox": 0.7062,
+  "dice_nbbox": 0.6458,
+  "sec": 30.8
+ },
+ "ISIC_0000135": {
+  "dice_gtbox": 0.9298,
+  "dice_nbbox": 0.9294,
+  "sec": 28.2
+ },
+ "ISIC_0000473": {
+  "dice_gtbox": 0.6596,
+  "dice_nbbox": 0.7403,
+  "sec": 28.8
+ },
+ "ISIC_0010344": {
+  "dice_gtbox": 0.7924,
+  "sec": 28.6
+ },
+ "ISIC_0010488": {
+  "dice_gtbox": 0.7457,
+  "dice_nbbox": 0.7097,
+  "sec": 32.4
+ },
+ "ISIC_0014609": {
+  "dice_gtbox": 0.8221,
+  "sec": 27.9
+ },
+ "ISIC_0015593": {
+  "dice_gtbox": 0.6514,
+  "sec": 30.3
+ },
+ "ISIC_0000120": {
+  "dice_gtbox": 0.7393,
+  "dice_nbbox": 0.7248,
+  "sec": 30.9
+ },
+ "ISIC_0015021": {
+  "dice_gtbox": 0.8335,
+  "sec": 32.6
+ },
+ "ISIC_0010174": {
+  "dice_gtbox": 0.6628,
+  "dice_nbbox": 0.7696,
+  "sec": 27.9
+ },
+ "ISIC_0014915": {
+  "dice_gtbox": 0.8379,
+  "sec": 35.4
+ },
+ "ISIC_0013592": {
+  "dice_gtbox": 0.9126,
+  "sec": 34.2
+ },
+ "ISIC_0010356": {
+  "dice_gtbox": 0.5308,
+  "dice_nbbox": 0.2892,
+  "sec": 32.1
+ },
+ "ISIC_0013896": {
+  "dice_gtbox": 0.3404,
+  "dice_nbbox": 0.3919,
+  "sec": 30.5
+ },
+ "ISIC_0015295": {
+  "dice_gtbox": 0.0462,
+  "sec": 30.8
+ },
+ "ISIC_0011353": {
+  "dice_gtbox": 0.9065,
+  "dice_nbbox": 0.9008,
+  "sec": 32.6
+ },
+ "ISIC_0000029": {
+  "dice_gtbox": 0.9642,
+  "dice_nbbox": 0.9629,
+  "sec": 29.2
+ },
+ "ISIC_0009879": {
+  "dice_gtbox": 0.6124,
+  "dice_nbbox": 0.5587,
+  "sec": 28.3
+ },
+ "ISIC_0013617": {
+  "dice_gtbox": 0.7238,
+  "sec": 31.0
+ }
+}

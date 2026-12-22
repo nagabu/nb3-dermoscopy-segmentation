@@ -1,0 +1,252 @@
+{
+ "aggregate": {
+  "dice": 0.895659074491955,
+  "precision": 0.9756435895183933,
+  "recall": 0.8405612719990541,
+  "area_ratio": 0.8673443232002288,
+  "dice_median": 0.9115738083300711
+ },
+ "per_image": [
+  {
+   "image_id": "ISIC_0000029",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.9851542117974713,
+   "precision": 0.9891620621638508,
+   "recall": 0.981178708090725,
+   "area_ratio": 0.9919291748253448
+  },
+  {
+   "image_id": "ISIC_0000112",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.832140482257447,
+   "precision": 1.0,
+   "recall": 0.7125347437900377,
+   "area_ratio": 0.7125347437900377
+  },
+  {
+   "image_id": "ISIC_0000120",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.7586194954174598,
+   "precision": 0.9996977976230857,
+   "recall": 0.6112224751165551,
+   "area_ratio": 0.6114072438389058
+  },
+  {
+   "image_id": "ISIC_0000135",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.9755054077785508,
+   "precision": 0.9963037571815949,
+   "recall": 0.9555576540730097,
+   "area_ratio": 0.9591027306532997
+  },
+  {
+   "image_id": "ISIC_0000143",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.8458019527409204,
+   "precision": 0.999765511510855,
+   "recall": 0.732930844598643,
+   "area_ratio": 0.7331027487545865
+  },
+  {
+   "image_id": "ISIC_0000426",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.8932265216702004,
+   "precision": 0.9999382952280397,
+   "recall": 0.8070947000539047,
+   "area_ratio": 0.8071445047215077
+  },
+  {
+   "image_id": "ISIC_0000473",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.8603697709074575,
+   "precision": 1.0,
+   "recall": 0.7549552029631112,
+   "area_ratio": 0.7549552029631112
+  },
+  {
+   "image_id": "ISIC_0000514",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.9588594264729707,
+   "precision": 0.9939317942631944,
+   "recall": 0.9261778575303593,
+   "area_ratio": 0.9318324082961232
+  },
+  {
+   "image_id": "ISIC_0000555",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.951311253239497,
+   "precision": 0.9994504561214193,
+   "recall": 0.9075962690088194,
+   "area_ratio": 0.9080953072260733
+  },
+  {
+   "image_id": "ISIC_0006114",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.9204029343929226,
+   "precision": 0.8736027618117197,
+   "recall": 0.9725012426649409,
+   "area_ratio": 1.1132076101134578
+  },
+  {
+   "image_id": "ISIC_0009879",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.8808546883990422,
+   "precision": 0.9961979131146423,
+   "recall": 0.7894495061633872,
+   "area_ratio": 0.7924625175083432
+  },
+  {
+   "image_id": "ISIC_0010174",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.7853078058620029,
+   "precision": 0.9972524720596443,
+   "recall": 0.6476612670885958,
+   "area_ratio": 0.6494456371223316
+  },
+  {
+   "image_id": "ISIC_0010344",
+   "source": "ai_studio_original",
+   "dice": 0.9448062524735016,
+   "precision": 0.8953956533497986,
+   "recall": 0.9999886020402348,
+   "area_ratio": 1.116811990653673
+  },
+  {
+   "image_id": "ISIC_0010356",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.7246171248002585,
+   "precision": 1.0,
+   "recall": 0.5681565425494475,
+   "area_ratio": 0.5681565425494475
+  },
+  {
+   "image_id": "ISIC_0010374",
+   "source": "ai_studio_original",
+   "dice": 0.9734406462676489,
+   "precision": 0.9891982148820547,
+   "recall": 0.958177230675128,
+   "area_ratio": 0.9686402747798879
+  },
+  {
+   "image_id": "ISIC_0010488",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.7841722802736965,
+   "precision": 1.0,
+   "recall": 0.6449698979146671,
+   "area_ratio": 0.6449698979146671
+  },
+  {
+   "image_id": "ISIC_0010850",
+   "source": "ai_studio_original",
+   "dice": 0.8122750080304826,
+   "precision": 1.0,
+   "recall": 0.6838914845797313,
+   "area_ratio": 0.6838914845797313
+  },
+  {
+   "image_id": "ISIC_0011333",
+   "source": "ai_studio_original",
+   "dice": 0.8894405271774856,
+   "precision": 1.0,
+   "recall": 0.8008940979243105,
+   "area_ratio": 0.8008940979243105
+  },
+  {
+   "image_id": "ISIC_0011353",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.8518518518518519,
+   "precision": 0.9999166087560806,
+   "recall": 0.7419813947732101,
+   "area_ratio": 0.7420432746849281
+  },
+  {
+   "image_id": "ISIC_0013592",
+   "source": "ai_studio_original",
+   "dice": 0.9011729977472228,
+   "precision": 0.8357491542225476,
+   "recall": 0.9777097548477575,
+   "area_ratio": 1.1698602982820465
+  },
+  {
+   "image_id": "ISIC_0013606",
+   "source": "ai_studio_original",
+   "dice": 0.8752390538500252,
+   "precision": 0.8468355607102226,
+   "recall": 0.9056140201383267,
+   "area_ratio": 1.0694095313838827
+  },
+  {
+   "image_id": "ISIC_0013617",
+   "source": "ai_studio_original",
+   "dice": 0.9080831535101754,
+   "precision": 1.0,
+   "recall": 0.8316413071465856,
+   "area_ratio": 0.8316413071465856
+  },
+  {
+   "image_id": "ISIC_0013896",
+   "source": "ai_studio_regenerated_2026-12-17",
+   "dice": 0.9436918616021027,
+   "precision": 0.8946762760180355,
+   "recall": 0.9983894604506535,
+   "area_ratio": 1.115922582516905
+  },
+  {
+   "image_id": "ISIC_0014609",
+   "source": "ai_studio_original",
+   "dice": 0.9489337166903249,
+   "precision": 0.9967525124101754,
+   "recall": 0.9054930562041338,
+   "area_ratio": 0.9084432142685311
+  },
+  {
+   "image_id": "ISIC_0014915",
+   "source": "ai_studio_original",
+   "dice": 0.928325875026768,
+   "precision": 0.9997752663248665,
+   "recall": 0.8664076599960209,
+   "area_ratio": 0.8666024147415654
+  },
+  {
+   "image_id": "ISIC_0014919",
+   "source": "ai_studio_original",
+   "dice": 0.9722735840239267,
+   "precision": 0.9937807180166921,
+   "recall": 0.9516776336165205,
+   "area_ratio": 0.9576334259290142
+  },
+  {
+   "image_id": "ISIC_0015021",
+   "source": "ai_studio_original",
+   "dice": 0.9736925994070214,
+   "precision": 0.9768367390819921,
+   "recall": 0.9705686348487494,
+   "area_ratio": 0.993583263218444
+  },
+  {
+   "image_id": "ISIC_0015295",
+   "source": "ai_studio_original",
+   "dice": 0.9497676373651259,
+   "precision": 0.9998107147305595,
+   "recall": 0.904495337818579,
+   "area_ratio": 0.9046665778755261
+  },
+  {
+   "image_id": "ISIC_0015312",
+   "source": "ai_studio_original",
+   "dice": 0.9253696505751219,
+   "precision": 0.9999992518431645,
+   "recall": 0.8611056324929435,
+   "area_ratio": 0.8611062767354905
+  },
+  {
+   "image_id": "ISIC_0015593",
+   "source": "ai_studio_original",
+   "dice": 0.9150644631499667,
+   "precision": 0.9952781941275601,
+   "recall": 0.8468159408125343,
+   "area_ratio": 0.8508334110091051
+  }
+ ],
+ "note": "Post-replacement AI Studio 30. Sixteen masks regenerated 2026-12-17 with Nano Banana 3 explicitly selected; superseded masks in masks/isic_ui30_superseded16/, pre-replacement scores in scores/superseded_pre_regen/."
+}
