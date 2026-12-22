@@ -20,4 +20,7 @@ group means. The lowest PH2 recall was 0.272.
 
 **Figure 4.** Inter-run agreement Dice between the two API masks for all 30
 primary ISIC images, sorted by agreement. Mean agreement was 0.940 and
-median 0.966. Two values were below 0.75: 0.572 and 0.742.
+median 0.966. Two values were below 0.75: 0.572 and 0.742. Groups mark the
+staged completion: initial subset (first 6 images), low-scoring cases
+(4 cases selected on pre-replacement AI Studio scores), and remaining
+cases (20 images).

@@ -8,8 +8,8 @@
  {
   "path": "README.md",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 6229,
-  "sha256": "1e259fe0ed6e28271728e879bfb16907af8098b9233cb7e64e848f1cbe573c7f"
+  "bytes": 6281,
+  "sha256": "e2633eb54dc5f596639ed9c1de5adbe972170c833829d7a0d12b1f18ab2c8d14"
  },
  {
   "path": "code/api_remaining.py",
@@ -122,14 +122,14 @@
  {
   "path": "code/regen_fig_v27.py",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 10313,
-  "sha256": "d9d5d299fa82037d6d4d8d354918eeb5ce7ab661d114632190de6c5c560e02c0"
+  "bytes": 10474,
+  "sha256": "6cedb310730e42e75f15a2b85a2719726362410da87ff402fb6e022d2f5968d9"
  },
  {
   "path": "figures/captions.md",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 1292,
-  "sha256": "6938d75297343f27b296802b37922b6afd4de86550f585bad29d645615188e4e"
+  "bytes": 1467,
+  "sha256": "ba84fd3b3c11142f8b93a0227300720162ed7aaa2bfa61d0f9d62a68672ed383"
  },
  {
   "path": "figures/fig1_study_design.pdf",
@@ -170,14 +170,14 @@
  {
   "path": "figures/fig4_api_agreement.pdf",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 19471,
-  "sha256": "998383ba333fe87302f9bf2a579d78f79669d43d908fb0881678d8e41cd13b74"
+  "bytes": 19472,
+  "sha256": "3f3c0b0937fbb36793fabe246e82aba1920d214c8433caf19e029dfed3c7c405"
  },
  {
   "path": "figures/fig4_api_agreement.png",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 187480,
-  "sha256": "d5f91ceb58b238b24ee05b1b304e449370a58df7a646c65beb3346da2bcb0b44"
+  "bytes": 187318,
+  "sha256": "f25bf4eaaa5488140f41bc14d51af6ba87262830ff23930d0237f6c84a484b1b"
  },
  {
   "path": "masks/isic_api/completion20/ISIC_0000029_r1.png",

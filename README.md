@@ -116,4 +116,4 @@ applied to this repository.
 ## Citation
 
 Please cite the medRxiv preprint (DOI to be added) and this repository
-(https://doi.org/10.5281/zenodo.25219942).
+(concept DOI https://doi.org/10.5281/zenodo.25219941, always resolving to the latest version).

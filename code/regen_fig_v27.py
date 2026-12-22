@@ -185,8 +185,11 @@ ax.text(29.4, 0.908, "0.90", ha="right", fontsize=9, color=C["verm"])
 ax.text(29.4, 0.758, "collapse threshold 0.75", ha="right", fontsize=9, color=C["verm"])
 for r in api_rows[:2]:
     i = api_rows.index(r)
+    # 0.742 point sits just below the 0.75 line: label below the point
+    # so the line does not cross the text
+    off = (8, -2) if r["agree"] < 0.6 else (8, -22)
     ax.annotate(f'{r["isic"]}\n{r["agree"]:.3f}', (i, r["agree"]),
-                textcoords="offset points", xytext=(8, -2), fontsize=8.5)
+                textcoords="offset points", xytext=off, fontsize=8.5)
 ax.set_xlabel("Primary ISIC images, sorted by inter-run agreement (n = 30)")
 ax.set_ylabel("Inter-run agreement Dice (API run 1 vs run 2)")
 ax.set_ylim(0.50, 1.02); ax.set_xlim(-1, 30)
