@@ -13,7 +13,10 @@ Panel a is the highest-Dice case in the sample, panel b the case closest to
 the median Dice of 0.912, panel c the lowest-recall case among cases with
 precision strictly 1.000 excluding panel d, and panel d the lowest-Dice case
 in the sample. Panels e and f are the two cases with inter-run agreement
-below 0.75. Images are from ISIC 2018 under CC BY-NC 4.0.
+below 0.75. The contour in panel a shows only the largest connected
+component; scoring and box construction used the full mask, including a
+thin frame-like component along the image border. Images are from
+ISIC 2018 under CC BY-NC 4.0.
 
 **Figure 3.** Precision and recall for 30 ISIC and 30 PH2 cases. Rings mark
 group means. The lowest PH2 recall was 0.272.

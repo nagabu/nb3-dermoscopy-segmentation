@@ -72,7 +72,10 @@ estimate.
 - `masks/medsam_isic_combo/` — MedSAM ISIC masks by box condition
   (`gtbox`, `nbbox`, `nbbox10`, `nbbox20`, `nbbox30`), post-replacement
 - `scores/` — per-image scores and summary statistics (CSV/JSON);
-  `scores/superseded_pre_regen/` holds pre-replacement score files
+  `scores/superseded_pre_regen/` holds pre-replacement score files.
+  `scores/medsam_results.json` is retained at top level because it is the
+  source of the manuscript's Hugging Face MedSAM port value (Dice 0.736);
+  note that its generated-box values derive from the pre-replacement masks
 - `prompts/` — fixed prompts used for generation
 - `sampling/` — sampled image ID lists (ISIC 30, PH2 stratified 30)
 - `code/` — generation and evaluation scripts (see below)
@@ -102,6 +105,10 @@ for the same image.
    `scores/` contains the per-image values reported in the manuscript.
 5. `code/regen_fig_v27.py` and `code/regen_fig_v23.py` regenerate the
    manuscript figures from the stored masks and scores.
+   `code/make_figures.py` and `code/combo_extra_analysis.py` are legacy
+   pre-replacement analysis scripts; they read
+   `scores/superseded_pre_regen/combination_numbers.json` in the original
+   layout and are kept for audit, not for reproducing manuscript values.
 
 ## Data sources
 

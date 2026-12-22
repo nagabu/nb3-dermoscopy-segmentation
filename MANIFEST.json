@@ -8,8 +8,8 @@
  {
   "path": "README.md",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 6589,
-  "sha256": "4c8bc68439e5ac09e0d930910615a4843a37645210fe1a6531aaed8101c311b2"
+  "bytes": 7079,
+  "sha256": "dcf4fe0cc3ddb2901fc51b81832c63877d5789bb4217d7a20d20dd0f9b86a632"
  },
  {
   "path": "code/api_remaining.py",
@@ -128,8 +128,8 @@
  {
   "path": "figures/captions.md",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 1467,
-  "sha256": "ba84fd3b3c11142f8b93a0227300720162ed7aaa2bfa61d0f9d62a68672ed383"
+  "bytes": 1645,
+  "sha256": "75e854ec57b50272f0f6fb116ea35b3df0fb058a69ee4dd6e5f0a0bc60812dad"
  },
  {
   "path": "figures/fig1_study_design.pdf",
@@ -2712,12 +2712,6 @@
   "sha256": "617d60aaa1b68ecb18507f033b8f3dd6d458a35a8a8b6de4964942f4c34b950c"
  },
  {
-  "path": "scores/combination_extra_numbers.json",
-  "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 28492,
-  "sha256": "7f77d28aed8bcdb7d820576a74aaab6bd8a68d8360b73ccc2af1d1fbafb155bc"
- },
- {
   "path": "scores/hardcase_result.json",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
   "bytes": 1213,
@@ -2748,12 +2742,6 @@
   "sha256": "0cb339fecb06ebb786cf8c10dcc551d1763c46681c1dd2ad3ebf5cf2796d57ed"
  },
  {
-  "path": "scores/isic_ui30_results.json",
-  "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 2768,
-  "sha256": "54b731f44776088c063df88d391b1f41466bb062ada42b3dedc1af5acfd104b3"
- },
- {
   "path": "scores/medsam_isic_regen_results.json",
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
   "bytes": 10985,
@@ -2776,12 +2764,6 @@
   "source": "nb3 repo update 2026-12-22 (post-replacement)",
   "bytes": 15204,
   "sha256": "2039b058f8d44a46b20334d7c0f9c3ab1ebd85256ea59f8bbb4e314f9f3c70b7"
- },
- {
-  "path": "scores/phase0_metrics.json",
-  "source": "nb3 repo update 2026-12-22 (post-replacement)",
-  "bytes": 23592,
-  "sha256": "2ea7bda35605d2af065d7a19a82839f6cfdf21c2de24278c9c79215d8bc5e593"
  },
  {
   "path": "scores/phase1_results.json",

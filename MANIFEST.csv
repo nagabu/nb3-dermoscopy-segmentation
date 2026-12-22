@@ -1,6 +1,6 @@
 path,source,bytes,sha256
 LICENSE,nb3 repo update 2026-12-22 (post-replacement),720,af134c421274f5bd100a35f7f12c2e7e36d08cb804ccfe8c06ef6511c929ec69
-README.md,nb3 repo update 2026-12-22 (post-replacement),6589,4c8bc68439e5ac09e0d930910615a4843a37645210fe1a6531aaed8101c311b2
+README.md,nb3 repo update 2026-12-22 (post-replacement),7079,dcf4fe0cc3ddb2901fc51b81832c63877d5789bb4217d7a20d20dd0f9b86a632
 code/api_remaining.py,nb3 repo update 2026-12-22 (post-replacement),5087,68c859ef64e8b12aa1e763e65e886c8170bc3328731bf05dc88d2c6b5cf73ee2
 code/api_remaining_analysis.py,nb3 repo update 2026-12-22 (post-replacement),4823,6f663e87e6a78a5ccbc81d265af555f428efece31b08f8a7f4243db444640f4b
 code/api_remaining_worker.py,nb3 repo update 2026-12-22 (post-replacement),3052,c3b7a30837a949d33d47b7c58bf5cdc98d023b8bca85a082e706a8b18354aa65
@@ -20,7 +20,7 @@ code/phase0_analysis.py,nb3 repo update 2026-12-22 (post-replacement),9637,612d2
 code/phase1_api.py,nb3 repo update 2026-12-22 (post-replacement),4600,2d5efbf8e41af3b78e7f7c35d264e4513529d53550944aa9ed368b6c67e6d552
 code/regen_fig_v23.py,nb3 repo update 2026-12-22 (post-replacement),8305,88bf15a656daa4c97928c2c0cf5414b06d86f23de59412b7887618ac3144a109
 code/regen_fig_v27.py,nb3 repo update 2026-12-22 (post-replacement),10474,6cedb310730e42e75f15a2b85a2719726362410da87ff402fb6e022d2f5968d9
-figures/captions.md,nb3 repo update 2026-12-22 (post-replacement),1467,ba84fd3b3c11142f8b93a0227300720162ed7aaa2bfa61d0f9d62a68672ed383
+figures/captions.md,nb3 repo update 2026-12-22 (post-replacement),1645,75e854ec57b50272f0f6fb116ea35b3df0fb058a69ee4dd6e5f0a0bc60812dad
 figures/fig1_study_design.pdf,nb3 repo update 2026-12-22 (post-replacement),97241,16ad4dcc007f0bb32ae01a59e3b5b9023873604d85c31ef21059b7a4043eec62
 figures/fig1_study_design.png,nb3 repo update 2026-12-22 (post-replacement),101935,63cfa4ea1105f4de28c3877b8a26e6d6b6ce3a6ee3cbff26436f9d11d37631cd
 figures/fig2_case_examples.pdf,nb3 repo update 2026-12-22 (post-replacement),727581,937d54f48e16dd79fd71012a5f67077dac29e8d41ace592d5d94ac35c64c4ff6
@@ -451,18 +451,15 @@ sampling/isic30_manifest.csv,nb3 repo update 2026-12-22 (post-replacement),1583,
 sampling/ph2_sample30.json,nb3 repo update 2026-12-22 (post-replacement),1172,8382cdb66d8e8674a5562814880e68cea42909201299276b196c47d9b8af41c2
 scores/api_summary30.csv,nb3 repo update 2026-12-22 (post-replacement),2952,1c72034fdec296d79991b30aa8618c0248d07eedda525921bf9b5f21dfd6afa7
 scores/api_summary30.json,nb3 repo update 2026-12-22 (post-replacement),7096,617d60aaa1b68ecb18507f033b8f3dd6d458a35a8a8b6de4964942f4c34b950c
-scores/combination_extra_numbers.json,nb3 repo update 2026-12-22 (post-replacement),28492,7f77d28aed8bcdb7d820576a74aaab6bd8a68d8360b73ccc2af1d1fbafb155bc
 scores/hardcase_result.json,nb3 repo update 2026-12-22 (post-replacement),1213,a246e4ba09656e9df6c4fe87085f202c76a6120746426b632fdfb9e5c6f23482
 scores/isic_aistudio30.json,nb3 repo update 2026-12-22 (post-replacement),6874,1288331737fd6b21c32aefc266d85c784717b7cd3994808c2333cf3f43eaad89
 scores/isic_aistudio30_per_image.csv,nb3 repo update 2026-12-22 (post-replacement),3428,3785240cc3f0954aed6cff08798c134cc806f73308535910ad801f0b48121311
 scores/isic_regen16_metadata.csv,nb3 repo update 2026-12-22 (post-replacement),5653,5d36227f15be17b144ffd706038df97a037cab5feab2b9081e851702ebb78e31
 scores/isic_regen16_score_summary.json,nb3 repo update 2026-12-22 (post-replacement),12955,0cb339fecb06ebb786cf8c10dcc551d1763c46681c1dd2ad3ebf5cf2796d57ed
-scores/isic_ui30_results.json,nb3 repo update 2026-12-22 (post-replacement),2768,54b731f44776088c063df88d391b1f41466bb062ada42b3dedc1af5acfd104b3
 scores/medsam_isic_regen_results.json,nb3 repo update 2026-12-22 (post-replacement),10985,23484a01595a78f227bed0b5eddb1bc920c63843d98d6740c459fe3e2c015667
 scores/medsam_results.json,nb3 repo update 2026-12-22 (post-replacement),2216,fda44d7f3de0e5127077e96b37ff9a49809d2381afb03b5f23a940eef998b8ea
 scores/ph2_generation_metadata.csv,nb3 repo update 2026-12-22 (post-replacement),25169,f714257bc6873f9fc52c8ab5686e33d9d9f763187f80301a09537be8428f8912
 scores/ph2_results_numbers.json,nb3 repo update 2026-12-22 (post-replacement),15204,2039b058f8d44a46b20334d7c0f9c3ab1ebd85256ea59f8bbb4e314f9f3c70b7
-scores/phase0_metrics.json,nb3 repo update 2026-12-22 (post-replacement),23592,2ea7bda35605d2af065d7a19a82839f6cfdf21c2de24278c9c79215d8bc5e593
 scores/phase1_results.json,nb3 repo update 2026-12-22 (post-replacement),4499,374a354a3c446ccce19b88a5cf943c18853ca2a2603187598319c811f3e29460
 scores/superseded_pre_regen/combination_extra_numbers.json,nb3 repo update 2026-12-22 (post-replacement),28492,7f77d28aed8bcdb7d820576a74aaab6bd8a68d8360b73ccc2af1d1fbafb155bc
 scores/superseded_pre_regen/combination_numbers.json,nb3 repo update 2026-12-22 (post-replacement),16879,169ec10f73a728700d3fcff1a530c0b10490c285b6ce7844f70501cb9014cabd
