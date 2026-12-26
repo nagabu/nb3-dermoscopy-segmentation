@@ -1,9 +1,10 @@
 # Evaluating a general-purpose image generation model for zero-shot dermoscopic lesion segmentation
 
-Data and code for the study: **"Evaluating a general-purpose image generation
-model for zero-shot dermoscopic lesion segmentation: accuracy,
-reproducibility, and failure modes"** (Takashi Nagaoka, Kindai University).
-A medRxiv preprint is in preparation; the DOI will be added here after posting.
+Data and code for the study: **"Dermoscopic Lesion Segmentation Using
+Nano Banana 3"** (Takashi Nagaoka, Kindai University).
+
+Preprint: Research Square (2026).
+https://doi.org/10.21203/rs.3.rs-12233113/v1
 
 We evaluated Nano Banana 3 (Google Gemini image generation model,
 `gemini-nano-banana-3`) for zero-shot dermoscopic lesion segmentation.
